@@ -2,7 +2,7 @@
 
 ## 생성형 AI 서비스
 
-AI를 내부 제작 도구로 사용한 사실, 생성 결과를 콘텐츠로 게시하는 경우, 사용자에게 AI 기반 제품·서비스를 제공하는 경우를 구분한다. [인공지능기본법](https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법)에서 제2조 정의·사업자 유형 및 제31조를 확인한다. [시행령](https://www.law.go.kr/LSW/lsInfoP.do?lsId=015032)과 [과기정통부 투명성 가이드라인](https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&mId=4&nttSeqNo=1215&sCode=eng)에서 사전 고지, 생성물 표시, 현실과 구분이 어려운 결과물, 고지 방식·예외를 각각 확인한다. 집행 계도기간과 법률 시행·적용 여부를 구분한다. 고영향 여부는 기능의 실제 사용 분야·의사결정 영향과 법령 분류 기준으로 확인한다.
+AI를 내부 제작 도구로 사용한 사실, 생성 결과를 콘텐츠로 게시하는 경우, 사용자에게 AI 기반 제품·서비스를 제공하는 경우를 구분한다. [인공지능기본법](https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법)에서 [제2조 정의](https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031810745)와 [제31조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031809497)를 확인한다. 운영자가 인공지능개발사업자 또는 인공지능이용사업자에 해당하는지 확인하며, 공급자의 모델을 API로 쓴다는 사실만으로 운영자의 사업자 지위를 확정하지 않는다. [시행령](https://www.law.go.kr/LSW/lsInfoP.do?lsId=015032)의 [제23조](https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0023&lsiSeq=288781&urlMode=lsScJoRltInfoR)과 [과기정통부 투명성 가이드라인](https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&mId=4&nttSeqNo=1215&sCode=eng)에서 사전 고지, 생성물 표시, 현실과 구분이 어려운 결과물, 고지 방식·예외를 각각 확인한다. 집행 계도기간과 법률 시행·적용 여부를 구분한다. 고영향 여부는 기능의 실제 사용 분야·의사결정 영향과 법령 분류 기준으로 확인한다.
 
 대화 저장·제3자 데이터 업로드·제공사 전송/학습·보관과 자동화된 결정 가능성은 개인정보·외부 업체 문서에서 추가 확인한다. 채팅 시작 전 고지와 결과 표시 위치, 업로드/삭제 UX, 관리자 로그 등 실제 근거를 찾아 연결한다.
 
